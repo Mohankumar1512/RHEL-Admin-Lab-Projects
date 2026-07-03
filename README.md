@@ -1,2 +1,2 @@
 # RHEL-Admin-Lab-Projects
-Hands-on Linux Admin projects using RHEL, Bash,
+Hands-on Linux Admin projects using RHEL, Bash
